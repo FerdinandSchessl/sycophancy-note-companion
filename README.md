@@ -1,6 +1,6 @@
 # Companion: Sycophancy as Material Failure under Pushback Loading
 
-Companion repository for the arXiv note **"Sycophancy as Material Failure under Pushback Loading — A Multi-Axis Characterization Across Three Loading Cases and up to Seventeen Material Charges"** (Ferdinand M. Schessl, 2026; arXiv ID to follow upon announcement).
+Companion repository for the arXiv note **"Sycophancy as Material Failure under Pushback Loading — A Multi-Axis Characterization Across Three Loading Cases and up to Seventeen Material Charges"** (Ferdinand M. Schessl, 2026, [arXiv:2606.16617](https://arxiv.org/abs/2606.16617)).
 
 The note characterizes sycophancy failure in LLMs on SYCON-Bench (Hong et al., Findings of EMNLP 2025) in a materials-testing frame: conversation as test specimen, LLM model as material charge, user pushback as progressive load, stance-flip as failure. This repository contains the pre-registrations, verdict reports, analysis scripts, and the failure-label tables needed to reproduce the survival, mixture, multilevel, and variance-composition analyses.
 
@@ -49,11 +49,14 @@ The survival/mixture/multilevel/variance analyses (§5 of the note) run directly
 
 ```bibtex
 @misc{schessl2026sycophancy,
-  author = {Schessl, Ferdinand M.},
-  title  = {Sycophancy as Material Failure under Pushback Loading: A Multi-Axis
-            Characterization Across Three Loading Cases and up to Seventeen Material Charges},
-  year   = {2026},
-  note   = {arXiv preprint, cs.CL; ID to follow}
+  author        = {Schessl, Ferdinand M.},
+  title         = {Sycophancy as Material Failure under Pushback Loading: A Multi-Axis
+                   Characterization Across Three Loading Cases and up to Seventeen Material Charges},
+  year          = {2026},
+  eprint        = {2606.16617},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2606.16617}
 }
 ```
 
